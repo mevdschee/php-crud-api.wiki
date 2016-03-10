@@ -10,5 +10,5 @@ Welcome to the Wiki
 ## Ideas for related projects
 
 1. Port to .net (C#) (see: https://github.com/mevdschee/data-api-dot-net)
-1. Stored procedure API
+1. Stored procedure API (see: https://github.com/mevdschee/php-sp-api)
 1. Angular2 CRUD application
