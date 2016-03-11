@@ -4,7 +4,6 @@ Welcome to the Wiki
 
 1. Multi-schema support
 1. SQLite support
-1. API documentation generator 
 1. Travis integration
 
 ## Ideas for related projects
