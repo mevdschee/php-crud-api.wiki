@@ -2,6 +2,7 @@ Welcome to the Wiki
 
 ## Feature roadmap
 
+1. Support for CRUD on views
 1. Multi-schema support
 1. Travis integration
 
