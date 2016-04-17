@@ -10,7 +10,7 @@ Welcome to the Wiki
 
 1. Some form of JWT token support
 1. Port to .net (C#) (see: https://github.com/mevdschee/data-api-dot-net)
-1. Port to Go
+1. Port to Go (see: https://github.com/mevdschee/go-crud-api)
 1. Port to Java
 1. Port to NodeJs (not sure how it will perform)
 1. Stored procedure API (see: https://github.com/mevdschee/php-sp-api)
