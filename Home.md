@@ -17,4 +17,4 @@ Welcome to the Wiki
 1. Port to Java
 1. Port to NodeJs (not sure how it will perform)
 1. Stored procedure API (see: https://github.com/mevdschee/php-sp-api)
-1. Front-end CRUD application (Handlebars based?)
+1. Front-end CRUD application (see: https://github.com/mevdschee/php-crud-ui)
