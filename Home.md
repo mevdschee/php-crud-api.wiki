@@ -2,7 +2,6 @@ Welcome to the Wiki
 
 ## Feature roadmap
 
-1. GIS (WKT) support
 1. Upload support
 1. Improved authentication documentation
 1. Support for CRUD on views
