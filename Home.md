@@ -2,8 +2,8 @@ Welcome to the Wiki
 
 ## Feature roadmap
 
-1. Upload support
-1. Improved authentication documentation
+1. Filters on nested entities
+1. Proxy for set of API's
 1. Support for CRUD on views
 1. Multi-schema support
 1. Travis integration
