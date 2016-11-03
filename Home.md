@@ -2,7 +2,6 @@ Welcome to the Wiki
 
 ## Feature roadmap
 
-1. Filters on nested entities
 1. Proxy for set of API's
 1. Support for CRUD on views
 1. Multi-schema support
