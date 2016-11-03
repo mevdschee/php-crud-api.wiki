@@ -2,6 +2,7 @@ Welcome to the Wiki
 
 ## Feature roadmap
 
+1. Better support for numbers and dates
 1. Proxy for set of API's
 1. Support for CRUD on views
 1. Multi-schema support
