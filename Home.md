@@ -3,7 +3,6 @@ Welcome to the Wiki
 ## Feature roadmap
 
 1. Configurable security settings (csrf, cors, jsonp)
-1. Support date filters
 1. Better support for numbers
 1. Proxy for set of API's
 1. Support for CRUD on views
