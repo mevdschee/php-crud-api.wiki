@@ -2,7 +2,7 @@ Welcome to the Wiki
 
 ## Feature roadmap
 
-1. Configurable security settings (csrf, cors, jsonp)
+1. Security better explained (csrf, cors)
 1. Better support for 64 bit integers
 1. Proxy for set of API's
 1. Multi-schema support
