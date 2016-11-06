@@ -5,7 +5,7 @@ Welcome to the Wiki
 1. Security better explained (csrf, cors)
 1. Better support for 64 bit integers
 1. Proxy for set of API's
-1. Multi-schema support
+1. Multi-schema support (as alternative for multi-database)
 1. Travis integration
 
 ## Ideas for related projects
