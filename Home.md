@@ -2,6 +2,7 @@ Welcome to the Wiki
 
 ## Feature roadmap
 
+1. Order functions: diff, dist, datediff, strlen
 1. Security better explained (csrf, cors)
 1. Better support for 64 bit integers
 1. Upsert support on edit
