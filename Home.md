@@ -2,7 +2,7 @@ Welcome to the Wiki
 
 ## Feature roadmap
 
-1. Order functions: diff, dist, datediff
+1. Order on diff functions: diff(numeric), dist(geo), diff(date)
 1. Security better explained (csrf, cors)
 1. Better support for 64 bit integers
 1. Upsert support on edit
