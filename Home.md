@@ -14,7 +14,7 @@ Welcome to the Wiki
 ## Ideas for related projects
 
 1. Some form of JWT token support (see: https://github.com/mevdschee/php-api-auth)
-1. Port to .net core (C#) (see: https://github.com/mevdschee/core-crud-api)
+1. Port to .net core (C#) (see: https://github.com/mevdschee/core-data-api)
 1. Port to .net (C#) (see: https://github.com/mevdschee/data-api-dot-net)
 1. Port to Go (see: https://github.com/mevdschee/go-crud-api)
 1. Port to Java
