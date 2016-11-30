@@ -5,7 +5,7 @@ Welcome to the Wiki
 1. Permissions on filters (disallow filters when key is missing?)
 1. Order on diff functions: diff(numeric), dist(geo), diff(date)
 1. Security better explained (csrf, cors)
-1. Better support for 64 bit integers
+1. Solution for 64 bit integers
 1. Upsert support on edit
 1. Proxy for set of API's
 1. Multi-schema support (as alternative for multi-database)
