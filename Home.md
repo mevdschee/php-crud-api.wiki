@@ -5,7 +5,6 @@ Welcome to the Wiki
 1. Permissions on filters (disallow filters when key is missing?)
 1. Order on diff functions: diff(numeric), dist(geo), diff(date)
 1. Security better explained (csrf, cors)
-1. Configuration option numerics as strings for 64 bit integers in JavaScript
 1. Test case for NaN float
 1. Detect DB version to adjust tests for features "binary", "spatial" and (in the future) "json".
 1. Upsert support on edit
