@@ -21,4 +21,5 @@ Welcome to the Wiki
 1. Port to Java (see: https://github.com/mevdschee/java-crud-api)
 1. Port to NodeJs (see: https://github.com/mevdschee/js-crud-api)
 1. Stored procedure API (see: https://github.com/mevdschee/php-sp-api)
-1. Front-end CRUD application (see: https://github.com/mevdschee/php-crud-ui)
+1. PHP CRUD application (see: https://github.com/mevdschee/php-crud-ui)
+1. Vue.js CRUD application (see: https://github.com/mevdschee/vue-crud-ui)
