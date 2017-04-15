@@ -79,6 +79,6 @@ Centos 6/7
     vi /etc/sysconfig/network-scripts/ifcfg-e*
       ONBOOT="yes"
       NM_CONTROLLED="no" (centos 6 only)
-    yum install nano git -y
+    yum install nano git
 
     
