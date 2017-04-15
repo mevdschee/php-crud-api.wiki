@@ -41,4 +41,3 @@ Debian 7/8
 Centos 6/7
 
     Use minimal.iso (not netinst.iso)
-    
