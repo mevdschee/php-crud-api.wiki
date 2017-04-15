@@ -31,6 +31,7 @@ Ubuntu 12/14/16
     Use mini.iso
     Choose LAMP+PostgreSQL packages
     sudo apt-get install nano git
+    sudo apt-get install php-dom php-zip (ubuntu 16 only)
     git clone https://github.com/mevdschee/php-crud-api.git
     cd php-crud-api
     mysql -uroot -proot
