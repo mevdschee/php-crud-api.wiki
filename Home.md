@@ -76,7 +76,7 @@ Debian 7/8
 Centos 6/7
 
     Use minimal.iso (not netinst.iso)
-    vi /etc/sysconfig/network-scripts/ifcfg-eth0
+    vi /etc/sysconfig/network-scripts/ifcfg-e*
       ONBOOT="yes"
       NM_CONTROLLED="no" (centos 6 only)
     yum install nano git -y
