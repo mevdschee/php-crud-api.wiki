@@ -35,7 +35,7 @@ Ubuntu 12/14/16
     git clone https://github.com/mevdschee/php-crud-api.git
     cd php-crud-api
     mysql -uroot -proot
-      CREATE DATABASE `php-crud-api`
+      CREATE DATABASE `php-crud-api`;
       exit
     cp tests/Config.php.dist tests/Config.php
     nano tests/Config.php
