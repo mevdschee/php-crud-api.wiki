@@ -32,8 +32,8 @@ Ubuntu 12/14/16
     Choose LAMP+PostgreSQL packages
     sudo apt-get install nano git sqlite3
     sudo apt-get install php-dom php-zip (ubuntu 16 only)
-    sudo apt-get install php5-pgsql (ubuntu 12/14 only)
-    sudo apt-get install php-pgsql (ubuntu 16 only)
+    sudo apt-get install php5-sqlite php5-pgsql (ubuntu 12/14 only)
+    sudo apt-get install php7.0-sqlite php-pgsql (ubuntu 16 only)
     git clone https://github.com/mevdschee/php-crud-api.git
     cd php-crud-api
     sudo su postgres
