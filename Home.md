@@ -26,13 +26,19 @@ Welcome to the Wiki
 
 ## VM installation
 
-Ubuntu 12/14/16: Use mini.iso
-Choose LAMP+PostgreSQL packages
-sudo apt-get install git
+Ubuntu 12/14/16
 
-Debian 7/8: Use netinst.iso
-Choose nothing but system tools
-sudo apt-get install git
+    Use mini.iso
+    Choose LAMP+PostgreSQL packages
+    sudo apt-get install git
 
-Centos 6/7: Use minimal.iso (not netinst.iso)
+Debian 7/8
 
+    Use netinst.iso
+    Choose nothing but system tools
+    sudo apt-get install git
+
+Centos 6/7
+
+    Use minimal.iso (not netinst.iso)
+    
