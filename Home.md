@@ -36,6 +36,7 @@ Ubuntu 12/14/16
     cd php-crud-api
     mysql -uroot -proot
       CREATE DATABASE `php-crud-api`
+      exit
     cp tests/Config.php.dist tests/Config.php
     nano tests/Config.php
       'hostname' => 'localhost',
