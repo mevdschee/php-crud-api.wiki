@@ -23,3 +23,16 @@ Welcome to the Wiki
 1. Stored procedure API (see: https://github.com/mevdschee/php-sp-api)
 1. PHP CRUD application (see: https://github.com/mevdschee/php-crud-ui)
 1. Vue.js CRUD application (see: https://github.com/mevdschee/vue-crud-ui)
+
+## VM installation
+
+Ubuntu 12/14/16: Use mini.iso
+Choose LAMP+PostgreSQL packages
+sudo apt-get install git
+
+Debian 7/8: Use netinst.iso
+Choose nothing but system tools
+sudo apt-get install git
+
+Centos 6/7: Use minimal.iso (not netinst.iso)
+
