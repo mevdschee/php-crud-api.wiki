@@ -31,6 +31,17 @@ Ubuntu 12/14/16
     Use mini.iso
     Choose LAMP+PostgreSQL packages
     sudo apt-get install git
+    mysql -uroot -proot
+      CREATE DATABASE `php-crud-api`
+    cp tests/Config.php.dist tests/Config.php
+    nano tests/Config.php
+      'hostname' => 'localhost',
+      'username' => 'root',
+      'password' => 'root',
+      'database' => 'php-crud-api',
+    wget https://getcomposer.org/composer.phar
+    php composer.phar install
+    vendor/phpunit/phpunit/phpunit
 
 Debian 7/8
 
