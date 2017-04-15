@@ -53,8 +53,8 @@ Ubuntu 12/14/16
     nano tests/Config.php
       'MySQL' => array(
         'hostname' => 'localhost',
-        'username' => 'root',
-        'password' => 'root',
+        'username' => 'php-crud-api',
+        'password' => 'php-crud-api',
         'database' => 'php-crud-api',
       ),
       'PostgreSQL' => array(
