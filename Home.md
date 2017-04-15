@@ -32,17 +32,37 @@ Ubuntu 12/14/16
     Choose LAMP+PostgreSQL packages
     sudo apt-get install nano git
     sudo apt-get install php-dom php-zip (ubuntu 16 only)
+    sudo apt-get install php5-pgsql (ubuntu 12/14 only)
+    sudo apt-get install php-pgsql (ubuntu 16 only)
     git clone https://github.com/mevdschee/php-crud-api.git
     cd php-crud-api
+    sudo su postgres
+    psql
+      CREATE DATABASE "php-crud-api";
+      CREATE USER "php-crud-api" WITH PASSWORD 'php-crud-api';
+      GRANT ALL PRIVILEGES ON DATABASE "php-crud-api" TO "php-crud-api";
+      \q
+      exit
     mysql -uroot -proot
       CREATE DATABASE `php-crud-api`;
+      CREATE USER 'php-crud-api'@'localhost' IDENTIFIED BY 'php-crud-api';
+      GRANT ALL PRIVILEGES ON `php-crud-api`.* TO 'php-crud-api'@'localhost';
+      FLUSH PRIVILEGES;
       exit
     cp tests/Config.php.dist tests/Config.php
     nano tests/Config.php
-      'hostname' => 'localhost',
-      'username' => 'root',
-      'password' => 'root',
-      'database' => 'php-crud-api',
+      'MySQL' => array(
+        'hostname' => 'localhost',
+        'username' => 'root',
+        'password' => 'root',
+        'database' => 'php-crud-api',
+      ),
+      'PostgreSQL' => array(
+          'hostname' => 'localhost',
+          'username' => 'php-crud-api',
+          'password' => 'php-crud-api',
+          'database' => 'php-crud-api',
+      ),
     wget https://getcomposer.org/composer.phar
     php composer.phar install
     vendor/phpunit/phpunit/phpunit
