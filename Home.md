@@ -32,6 +32,7 @@ Ubuntu 12/14/16
     Choose LAMP+PostgreSQL packages
     sudo apt-get install nano git
     git clone https://github.com/mevdschee/php-crud-api.git
+    cd php-crud-api
     mysql -uroot -proot
       CREATE DATABASE `php-crud-api`
     cp tests/Config.php.dist tests/Config.php
