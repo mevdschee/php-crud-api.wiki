@@ -91,7 +91,7 @@ Debian 7/8
     Choose nothing but system tools
     su
     apt-get install postgresql mysql-server sqlite3
-    apt-get install php5-cli php5-sqlite php5-pgsql
+    apt-get install php5-cli php5-sqlite php5-pgsql php5-mysqlnd
     apt-get install nano git
     su postgres
     psql
