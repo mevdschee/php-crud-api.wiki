@@ -26,6 +26,17 @@ Welcome to the Wiki
 
 ## VM installation
 
+General tips
+
+    Set your network interface to bridged
+    apt-get install openssh-server
+    sudo nano /etc/sysctl.conf
+      net.ipv6.conf.all.disable_ipv6 = 1
+      net.ipv6.conf.default.disable_ipv6 = 1
+      net.ipv6.conf.lo.disable_ipv6 = 1
+      net.ipv6.conf.eth0.disable_ipv6 = 1
+    reboot
+
 Ubuntu 12/14/16
 
     Use mini.iso
