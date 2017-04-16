@@ -137,9 +137,13 @@ Debian 7/8
 Centos 6/7
 
     Use minimal.iso (not netinst.iso)
+    useradd maurits
+    passwd maurits
+    su
     vi /etc/sysconfig/network-scripts/ifcfg-e*
       ONBOOT="yes"
       NM_CONTROLLED="no" (centos 6 only)
     yum install nano git
-
+    yum install postgresql postgresql-contrib mysql-server sqlite
+    
     
