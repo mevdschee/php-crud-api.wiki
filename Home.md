@@ -152,3 +152,10 @@ Centos 6/7
     systemctl enable postgresql (centos 7 only)
     postgresql-setup initdb (centos 7 only)
     systemctl start postgresql (centos 7 only)
+    su postgres
+    psql
+      CREATE DATABASE "php-crud-api";
+      CREATE USER "php-crud-api" WITH PASSWORD 'php-crud-api';
+      GRANT ALL PRIVILEGES ON DATABASE "php-crud-api" TO "php-crud-api";
+      \q
+    exit
