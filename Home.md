@@ -28,7 +28,7 @@ Welcome to the Wiki
 
 General tips
 
-    Set your network interface to bridged
+    Use virtualbox and set your network interface to bridged
     apt-get install openssh-server
     sudo nano /etc/sysctl.conf
       net.ipv6.conf.all.disable_ipv6 = 1
