@@ -144,6 +144,7 @@ Centos 6/7
       ONBOOT="yes"
       NM_CONTROLLED="no" (centos 6 only)
     yum install nano git
-    yum install postgresql postgresql-contrib mysql-server sqlite
+    yum install postgresql postgresql-server postgresql-contrib
+    yum install mysql-server sqlite
     
     
