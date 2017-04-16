@@ -53,7 +53,7 @@ Ubuntu 12/14/16
       CREATE USER "php-crud-api" WITH PASSWORD 'php-crud-api';
       GRANT ALL PRIVILEGES ON DATABASE "php-crud-api" TO "php-crud-api";
       \q
-      exit
+    exit
     mysql -uroot -proot
       CREATE DATABASE `php-crud-api`;
       CREATE USER 'php-crud-api'@'localhost' IDENTIFIED BY 'php-crud-api';
@@ -99,11 +99,39 @@ Debian 7/8
       GRANT ALL PRIVILEGES ON DATABASE "php-crud-api" TO "php-crud-api";
       \q
     exit
+    mysql -uroot -proot
+      CREATE DATABASE `php-crud-api`;
+      CREATE USER 'php-crud-api'@'localhost' IDENTIFIED BY 'php-crud-api';
+      GRANT ALL PRIVILEGES ON `php-crud-api`.* TO 'php-crud-api'@'localhost';
+      FLUSH PRIVILEGES;
+      exit
     exit
     git clone https://github.com/mevdschee/php-crud-api.git
     cd php-crud-api
-
-
+    cp tests/Config.php.dist tests/Config.php
+    nano tests/Config.php
+      'MySQL' => array(
+        'hostname' => 'localhost',
+        'username' => 'php-crud-api',
+        'password' => 'php-crud-api',
+        'database' => 'php-crud-api',
+      ),
+      'PostgreSQL' => array(
+          'hostname' => 'localhost',
+          'username' => 'php-crud-api',
+          'password' => 'php-crud-api',
+          'database' => 'php-crud-api',
+      ),
+      'SQLite' => array(
+          'hostname' => '',
+          'username' => '',
+          'password' => '',
+          'database' => 'tests/sqlite.db',
+      ),
+      /* Uncomment and update for any databases you want to use.
+    wget https://getcomposer.org/composer.phar
+    php composer.phar install
+    vendor/phpunit/phpunit/phpunit
 
 Centos 6/7
 
