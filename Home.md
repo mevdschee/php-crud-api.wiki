@@ -63,6 +63,12 @@ Ubuntu 12/14/16
           'password' => 'php-crud-api',
           'database' => 'php-crud-api',
       ),
+      'SQLite' => array(
+          'hostname' => '',
+          'username' => '',
+          'password' => '',
+          'database' => 'tests/sqlite.db',
+      ),
     wget https://getcomposer.org/composer.phar
     php composer.phar install
     vendor/phpunit/phpunit/phpunit
