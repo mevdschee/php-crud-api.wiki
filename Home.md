@@ -146,5 +146,9 @@ Centos 6/7
     yum install nano git
     yum install postgresql postgresql-server postgresql-contrib
     yum install mysql-server sqlite
-    
-    
+    chkconfig postgresql on (centos 6 only)
+    service postgresql initdb (centos 6 only)
+    service postgresql start (centos 6 only)
+    systemctl enable postgresql (centos 7 only)
+    postgresql-setup initdb (centos 7 only)
+    systemctl start postgresql (centos 7 only)
