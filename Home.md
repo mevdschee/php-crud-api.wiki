@@ -160,8 +160,9 @@ Centos 6/7
     postgresql-setup initdb (centos 7 only)
     systemctl start postgresql (centos 7 only)
     nano /var/lib/pgsql/data/pg_hba.conf
-      replace 'ident' by 'md5' (3x)
-    /etc/init.d/postgresql restart
+      replace 'ident' by 'md5' (for 'host' not for 'local')
+    /etc/init.d/postgresql restart (centos 6 only)
+    systemctl restart postgresql (centos 7 only)
     su postgres
     psql
       CREATE DATABASE "php-crud-api";
