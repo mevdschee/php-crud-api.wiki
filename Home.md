@@ -39,8 +39,8 @@ General tips
 
 Ubuntu 12/14/16
 
-    Use mini.iso
-    Choose LAMP+PostgreSQL packages
+    #Use mini.iso
+    #Choose LAMP+PostgreSQL packages
     sudo apt-get install nano git sqlite3
     sudo apt-get install php-dom php-zip (ubuntu 16 only)
     sudo apt-get install php5-sqlite php5-pgsql (ubuntu 12/14 only)
@@ -87,8 +87,8 @@ Ubuntu 12/14/16
 
 Debian 7/8
 
-    Use netinst.iso
-    Choose nothing but system tools
+    #Use netinst.iso
+    #Choose nothing but system tools
     su
     apt-get install postgresql mysql-server sqlite3
     apt-get install php5-cli php5-sqlite php5-pgsql php5-mysqlnd
@@ -136,7 +136,7 @@ Debian 7/8
 
 Centos 6/7
 
-    Use minimal.iso (not netinst.iso)
+    #Use minimal.iso (not netinst.iso)
     useradd maurits
     passwd maurits
     su
@@ -160,7 +160,7 @@ Centos 6/7
     postgresql-setup initdb (centos 7 only)
     systemctl start postgresql (centos 7 only)
     nano /var/lib/pgsql/data/pg_hba.conf
-      replace 'ident' by 'md5' (for 'host' not for 'local')
+      #replace 'ident' by 'md5' (for 'host' not for 'local')
     /etc/init.d/postgresql restart (centos 6 only)
     systemctl restart postgresql (centos 7 only)
     su postgres
