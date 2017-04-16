@@ -69,6 +69,7 @@ Ubuntu 12/14/16
           'password' => '',
           'database' => 'tests/sqlite.db',
       ),
+      /* Uncomment and update for any databases you want to use.
     wget https://getcomposer.org/composer.phar
     php composer.phar install
     vendor/phpunit/phpunit/phpunit
