@@ -143,7 +143,8 @@ Centos 6/7
     vi /etc/sysconfig/network-scripts/ifcfg-e*
       ONBOOT="yes"
       NM_CONTROLLED="no" (centos 6 only)
-    yum install nano git
+    yum install nano git wget
+    yum install php-cli php-sqlite3 php-pgsql php-mysqli php-dom
     yum install sqlite postgresql postgresql-server postgresql-contrib
     yum install mysql-server (centos 6 only)
     yum install mariadb-server (centos 7 only)
