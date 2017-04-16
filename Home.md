@@ -89,7 +89,21 @@ Debian 7/8
 
     Use netinst.iso
     Choose nothing but system tools
-    sudo apt-get install git
+    su
+    apt-get install postgresql mysql-server sqlite3
+    apt-get install nano git
+    su postgres
+    psql
+      CREATE DATABASE "php-crud-api";
+      CREATE USER "php-crud-api" WITH PASSWORD 'php-crud-api';
+      GRANT ALL PRIVILEGES ON DATABASE "php-crud-api" TO "php-crud-api";
+      \q
+    exit
+    exit
+    git clone https://github.com/mevdschee/php-crud-api.git
+    cd php-crud-api
+
+
 
 Centos 6/7
 
