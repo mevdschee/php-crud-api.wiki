@@ -1,5 +1,11 @@
 Welcome to the Wiki
 
+## Feature roadmap v2 (breaking changes)
+
+1. Include puts object in place of foreign key values
+1. Include can be repeated to indicate multiple include paths
+1. No more streaming output, more powerful handlers
+
 ## Feature roadmap
 
 1. Permissions on filters (disallow filters when key is missing?)
@@ -8,7 +14,6 @@ Welcome to the Wiki
 1. Test case for NaN float
 1. Detect DB version to adjust tests for features "binary", "spatial" and (in the future) "json".
 1. Upsert support on edit
-1. Proxy for set of API's
 1. Multi-schema support (as alternative for multi-database)
 1. Travis integration
 
