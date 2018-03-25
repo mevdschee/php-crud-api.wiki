@@ -4,6 +4,7 @@ Welcome to the Wiki
 
 1. Include puts object in place of foreign key values
 1. Include can be repeated to indicate multiple include paths
+1. Transform=1 by default, no more client lib and condensed output
 1. No more streaming output, more powerful handlers
 
 ## Feature roadmap
