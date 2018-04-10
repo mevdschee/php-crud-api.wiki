@@ -7,6 +7,8 @@ Welcome to the Wiki
 1. Transform=1 by default, no more client lib and condensed output
 1. No more streaming output, more powerful handlers
 
+WIP repo: https://github.com/mevdschee/php-crud-api2
+
 ## Feature roadmap
 
 1. Permissions on filters (disallow filters when key is missing?)
