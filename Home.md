@@ -1,6 +1,6 @@
 Welcome to the Wiki
 
-## Feature roadmap v2 (breaking changes)
+## v2 breaking changes
 
 1. Include is renamed to "join" and "columns" to "include"
 1. Join puts object in place of foreign key values
