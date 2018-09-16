@@ -2,12 +2,10 @@ Welcome to the Wiki
 
 ## Feature roadmap v2 (breaking changes)
 
-1. Include puts object in place of foreign key values
-1. Include can be repeated to indicate multiple include paths
+1. Join puts object in place of foreign key values
+1. Join can be repeated to indicate multiple include paths
 1. Transform=1 by default, no more client lib and condensed output
 1. No more streaming output, more powerful handlers
-
-WIP repo: https://github.com/mevdschee/php-crud-api2
 
 ## Feature roadmap
 
@@ -125,7 +123,8 @@ Debian 7/8
         'password' => 'php-crud-api',
         'database' => 'php-crud-api',
       ),
-      'PostgreSQL' => array(
+      'PostgreSQL' => array(WIP repo: https://github.com/mevdschee/php-crud-api2
+
           'hostname' => 'localhost',
           'username' => 'php-crud-api',
           'password' => 'php-crud-api',
