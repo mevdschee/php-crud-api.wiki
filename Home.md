@@ -3,7 +3,7 @@ Welcome to the Wiki
 ## v2 breaking changes
 
 1. Path starts with "records" for data and "columns" for structure
-1. Include is renamed to "join" and "columns" to "include"
+1. Parameter "include" is renamed to "join" and "columns" to "include"
 1. Join puts object in place of foreign key values
 1. Join can be repeated to indicate multiple include paths
 1. Transform=1 by default, no more client lib and condensed output
