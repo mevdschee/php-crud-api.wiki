@@ -12,6 +12,7 @@ Welcome to the Wiki
 ## Feature roadmap
 
 1. Order on diff functions: diff(numeric), dist(geo), diff(date)
+1. filter on hasmany or habtm relations
 1. Security better explained (csrf, cors)
 1. Test case for NaN float
 1. Upsert support on edit
