@@ -1,15 +1,14 @@
 Welcome to the Wiki
 
-## v2 breaking changes
-
-1. Path starts with "records" for data and "columns" for structure
-1. Parameter "include" is renamed to "join" and "columns" to "include"
-1. Join puts object in place of foreign key values
-1. Join can be repeated to indicate multiple include paths
-1. Transform=1 by default, no more client lib and condensed output
-1. No more streaming output, more powerful handlers
-
 ## Feature roadmap
+
+My top 3 (2021):
+
+1. compatibility and support (upgrading and answering issues, helping people)
+1. add Oracle database (+commercial support? who would want to pay?)
+1. procedure support (sql templates, pathql maybe? there is a branch)
+
+Other wishes:
 
 1. Order on diff functions: diff(numeric), dist(geo), diff(date)
 1. Filter on hasmany or habtm relations
